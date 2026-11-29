@@ -2,6 +2,7 @@ import type { MapDialogData } from "./types";
 import toyamaEkimae from "../assets/maps/toyama-ekimae.webp";
 import shirakawagoOgimachi from "../assets/maps/shirakawago-ogimachi.webp";
 import kusakaruBus from "../assets/maps/kusakaru-bus.webp";
+import shiraitoBus from "../assets/maps/shiraito-bus.webp";
 
 export const mapDialogs: MapDialogData[] = [
   {
@@ -44,20 +45,6 @@ export const mapDialogs: MapDialogData[] = [
     title: "草輕巴士 上下車位置",
     pins: [
       {
-        icon: "💧",
-        rich: [
-          { tag: "b", children: ["11/29 去白絲瀑布："] },
-          "輕井澤站北口巴士站 2 號乘車處（右下小圖紅色標記，旧軽井沢・北軽井沢・草津方面行き）。",
-        ],
-      },
-      {
-        icon: "🚏",
-        rich: [
-          { tag: "b", children: ["11/29 從白絲瀑布回來："] },
-          "在白絲瀑布巴士站搭往輕井澤站方向的車，舊輕井澤下車（就是右上小圖往輕井澤站那支站牌）。白絲瀑布站的位置圖還沒放，先用行程裡的 Google 地圖連結。",
-        ],
-      },
-      {
         icon: "📍",
         rich: [
           { tag: "b", children: ["往草津（11/30 的備案）："] },
@@ -80,6 +67,47 @@ export const mapDialogs: MapDialogData[] = [
         alt: "草輕交通巴士站位置圖：輕井澤站北口 2 號乘車處，以及旧軽井沢巴士站往草津方向的站牌",
         width: 1348,
         height: 1288,
+      },
+    ],
+  },
+  {
+    id: "shiraitomap",
+    title: "白絲瀑布巴士 上下車位置",
+    pins: [
+      {
+        icon: "🚉",
+        rich: [
+          { tag: "b", children: ["去程上車："] },
+          "輕井澤站北口巴士站 2 號乘車處（上圖右下紅色標記，旧軽井沢・北軽井沢・草津方面行き）。",
+        ],
+      },
+      {
+        icon: "💧",
+        rich: [
+          { tag: "b", children: ["去程下車："] },
+          "「白糸の滝」站（下圖 ①），過馬路到売店前的遊步道入口，再走約 200 m 上坡到瀑布。",
+        ],
+      },
+      {
+        icon: "🚏",
+        rich: [
+          { tag: "b", children: ["回程上車："] },
+          "売店這側、往三笠・軽井沢駅方向的站牌（下圖 ②），在「旧軽井沢」下車。站牌位置是依靠左行駛推定的示意，上車前看站牌寫「軽井沢駅方面」。",
+        ],
+      },
+    ],
+    images: [
+      {
+        src: kusakaruBus,
+        alt: "草輕交通巴士站位置圖：輕井澤站北口 2 號乘車處",
+        width: 1348,
+        height: 1288,
+      },
+      {
+        src: shiraitoBus,
+        alt: "白糸の滝巴士站示意圖：去程下車站在停車場側，回程上車站在売店側，遊步道約 200 m 到瀑布",
+        width: 1500,
+        height: 1200,
       },
     ],
   },

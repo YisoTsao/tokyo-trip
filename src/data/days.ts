@@ -1028,8 +1028,8 @@ export const days: Day[] = [
               },
               {
                 kind: "map",
-                label: "上車位置",
-                dialog: "busmap",
+                label: "上下車位置",
+                dialog: "shiraitomap",
               },
             ],
           },
@@ -1070,7 +1070,7 @@ export const days: Day[] = [
               {
                 kind: "map",
                 label: "上下車位置",
-                dialog: "busmap",
+                dialog: "shiraitomap",
               },
               {
                 kind: "link",
