@@ -1026,6 +1026,11 @@ export const days: Day[] = [
                 label: "白糸ハイランドウェイ 道路狀況",
                 href: "https://karuizawa-shw.com/",
               },
+              {
+                kind: "map",
+                label: "上車位置",
+                dialog: "busmap",
+              },
             ],
           },
         ],
@@ -1058,6 +1063,21 @@ export const days: Day[] = [
           {
             k: "em",
             rich: ["下一班 12:30（12:49 到舊輕井澤）；搭 11:10 去的話就坐這班回來"],
+          },
+          {
+            k: "links",
+            items: [
+              {
+                kind: "map",
+                label: "上下車位置",
+                dialog: "busmap",
+              },
+              {
+                kind: "link",
+                label: "白絲瀑布巴士站（Google 地圖）",
+                href: "https://www.google.com/maps/search/?api=1&query=%E7%99%BD%E7%B3%B8%E3%81%AE%E6%BB%9D%20%E3%83%90%E3%82%B9%E5%81%9C%20%E8%BB%BD%E4%BA%95%E6%B2%A2",
+              },
+            ],
           },
         ],
       },
