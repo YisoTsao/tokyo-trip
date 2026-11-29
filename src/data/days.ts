@@ -209,8 +209,8 @@ export const days: Day[] = [
             items: [
               {
                 kind: "link",
-                label: "時刻表",
-                href: "https://www.jreast.co.jp/aas/20191128_h_tyhoon_multtc_01.pdf",
+                label: "富山站時刻表（2026）",
+                href: "https://timetable.jr-odekake.net/station-timetable/2675006001?date=20261127",
               },
             ],
           },
@@ -989,6 +989,16 @@ export const days: Day[] = [
               "原訂 16:15 富山 → 輕井澤的票改成這班。注意：11:21 的はくたか 560 號、12:22 的 562 號都不停輕井澤，錯過這班要搭到長野再轉あさま",
             ],
           },
+          {
+            k: "links",
+            items: [
+              {
+                kind: "link",
+                label: "富山站時刻表（2026）",
+                href: "https://timetable.jr-odekake.net/station-timetable/2675006001?date=20261129",
+              },
+            ],
+          },
         ],
       },
       {
@@ -1214,6 +1224,16 @@ export const days: Day[] = [
               "要新買票。下一班 07:33 はくたか 551 號（08:05 到長野）就改坐 08:15 的巴士",
             ],
           },
+          {
+            k: "links",
+            items: [
+              {
+                kind: "link",
+                label: "輕井澤站時刻表（往長野・平日）",
+                href: "https://timetables.jreast.co.jp/2610/timetable/tt0518/0518010.html",
+              },
+            ],
+          },
         ],
       },
       {
@@ -1374,6 +1394,16 @@ export const days: Day[] = [
           {
             k: "em",
             rich: ["班次出發前用乘換 App 確認"],
+          },
+          {
+            k: "links",
+            items: [
+              {
+                kind: "link",
+                label: "長野站時刻表（往高崎・平日）",
+                href: "https://timetables.jreast.co.jp/2610/timetable/tt1105/1105010.html",
+              },
+            ],
           },
         ],
       },
@@ -1836,6 +1866,11 @@ export const days: Day[] = [
                 kind: "link",
                 label: "北陸新幹線時刻表（輕井澤 → 田町）",
                 href: "https://japantravel.navitime.com/zh-tw/area/jp/route/result/?start=00002048&goal=00006495&start_name=%E8%BC%95%E4%BA%95%E6%BE%A4&goal_name=%E7%94%B0%E7%94%BA(%E6%9D%B1%E4%BA%AC%E9%83%BD)&cid=&from=route_result_search_box&date_time=2026-12-01T12%3A20",
+              },
+              {
+                kind: "link",
+                label: "輕井澤站時刻表（往東京・平日）",
+                href: "https://timetables.jreast.co.jp/2610/timetable/tt0518/0518020.html",
               },
             ],
           },
