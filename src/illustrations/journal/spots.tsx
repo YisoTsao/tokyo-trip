@@ -259,7 +259,7 @@ export const daySpots = [
   SpotGorge,
   SpotGassho,
   SpotShinkansen,
-  SpotAlpine,
   SpotOnsen,
+  SpotShinkansen,
   SpotTokyo,
 ];
