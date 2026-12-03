@@ -19,8 +19,8 @@ const RIDES: Record<string, RideRef> = {
   "e2-chitetsu": { day: 2, times: ["約 07:31–07:59"], tickets: ["富山地鐵本線"] },
   "e2-trolley": { day: 2, times: ["08:17–09:33", "11:04–12:23"], tickets: ["黑部峽谷觀光小火車"] },
   "e2-return": { day: 2, times: ["15:10–15:32", "15:42–15:54"], tickets: ["富山地鐵本線", "北陸新幹線 富山 → 黑部宇奈月溫泉"] },
-  // 11/28–30 立山高原巴士停駛：白川郷提前到 Day 3，Day 4 直接到輕井澤，Day 5 從扇澤上室堂再去草津
-  "e3-alpen": { day: 5, times: ["約 09:30–11:00", "約 12:45–14:15"], tickets: ["扇澤 ⇄ 室堂"] },
+  // 11/28–30 立山高原巴士停駛：白川郷提前到 Day 3，Day 4 直接到輕井澤，立山取消
+  "e5-bus": { day: 5, times: ["14:40–約 15:55"], tickets: ["草輕交通巴士 輕井澤站 → 草津溫泉"] },
   "e4-bus-go": { day: 3, times: ["09:00–10:20"], tickets: ["高速巴士 富山駅前 → 白川郷"] },
   "e4-bus-back": { day: 3, times: ["14:10–15:30"], tickets: ["高速巴士 白川郷 → 富山駅前"] },
   "e4-shinkansen": { day: 4, times: ["08:42–10:18"], tickets: ["北陸新幹線 富山 → 輕井澤"] },

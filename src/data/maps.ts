@@ -47,7 +47,7 @@ export const mapDialogs: MapDialogData[] = [
       {
         icon: "📍",
         rich: [
-          { tag: "b", children: ["往草津（11/30 的備案）："] },
+          { tag: "b", children: ["從舊輕井澤搭往草津："] },
           "在「旧軽井沢バス停」",
           { tag: "b", children: ["北軽井沢・草津温泉方面行き"] },
           "的站牌上車（右上小圖下方那支紅色站牌，在旧軽臨時交番旁、草輕交通站舍的斜對面）。上方那支是往輕井澤站的，不要站錯邊。",
@@ -56,7 +56,7 @@ export const mapDialogs: MapDialogData[] = [
       {
         icon: "🚉",
         rich: [
-          { tag: "b", children: ["從輕井澤站搭："] },
+          { tag: "b", children: ["11/30 從輕井澤站搭："] },
           "北口巴士站 2 號乘車處（旧軽井沢・北軽井沢・草津方面行き）。12/1 從草津回來在舊輕井澤下車，是對面那支（往輕井澤站方向）站牌。",
         ],
       },
